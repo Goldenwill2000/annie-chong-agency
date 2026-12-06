@@ -19,16 +19,18 @@ export function Brand({ footer = false }) {
     <a
       className={`brand${footer ? ' brand-footer' : ''}`}
       href="#home"
-      aria-label={footer ? 'Adventures Agency, back to top' : 'Adventures Agency home'}
+      aria-label={footer ? 'Annie Chong Agency, back to top' : 'Annie Chong Agency home'}
     >
       <span className="brand-mark" aria-hidden="true">
-        <svg viewBox="0 0 40 40" fill="none">
-          <path d="M20 3 34 8v10c0 9-5.8 15.3-14 19C11.8 33.3 6 27 6 18V8l14-5Z" />
-          <path d="m13 20 5 5 10-11" />
+        <svg viewBox="0 0 64 64" fill="none">
+          <rect width="64" height="64" rx="15" fill="currentColor" />
+          <path d="M48 18.5c-3.2-3.1-7.5-4.8-12.2-4.8-10.1 0-18 7.9-18 18s7.9 18 18 18c4.7 0 9-1.7 12.2-4.8" stroke="#f4f4f1" strokeWidth="4" strokeLinecap="round" />
+          <path d="M17.5 48 31 14l14.5 34M23.5 36.5h15" stroke="#d6b98b" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
+          <circle cx="31" cy="14" r="2.5" fill="#f4f4f1" />
         </svg>
       </span>
       <span className="brand-name">
-        ADVENTURES
+        ANNIE CHONG
         <small>AGENCY</small>
       </span>
     </a>

@@ -111,7 +111,7 @@ export function IntroSection() {
         </h2>
         <div className="intro-bottom">
           <p>
-            Adventures Agency is a general insurance company focused on
+            Annie Chong Agency is a general insurance company focused on
             helping individuals and businesses understand the cover
             available for risks such as property, motor, liability, and
             commercial needs. We value clear information, considered
@@ -239,14 +239,14 @@ export function AwardsSection() {
             <li>Eagle Member</li>
           </ul>
           <p className="awards-caption">
-            Pictured: Premier Elite Club Member (2023), Star Pines Club (2023),
+            Pictured: Premier Elite Club Member (2023), Star P-Line Club (2023),
             and the 20 Years Loyalty Program certificate (2024).
           </p>
         </div>
         <div className="awards-photo">
           <img
             src={allianzAwardsImage}
-            alt="Annie Chong with her Allianz Premier Elite Club Member 2023 award, Star Pines Club 2023 trophy, and 20 Years Loyalty Program 2024 certificate"
+            alt="Annie Chong with her Allianz Premier Elite Club Member 2023 award, Star P-Line Club 2023 trophy, and 20 Years Loyalty Program 2024 certificate"
             loading="lazy"
           />
         </div>
@@ -303,7 +303,7 @@ export function DirectorSection() {
         </blockquote>
         <div className="director-signoff">
           <span />
-          <p>Annie Chong <small>ADVENTURES AGENCY · STAR AGENT</small></p>
+          <p>Annie Chong <small>ANNIE CHONG AGENCY · STAR AGENT</small></p>
         </div>
       </div>
     </section>
